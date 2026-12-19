@@ -89,7 +89,7 @@ Hint: \# marks the co-first author.
 
 ## Services
 
-Reviewer: IEEE TCAD, IEEE TNNLS, ICRA, IEEE ISCAS, Neural Networks, The Journal of Supercomputing, etc.
+Reviewer: IEEE TCAD, IEEE TMC, IEEE TNNLS, ICRA, IEEE ISCAS, Neural Networks, The Journal of Supercomputing, etc.
 
 ## Grant
 
